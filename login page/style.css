@@ -1,0 +1,73 @@
+.body{
+    padding: 0px;
+    margin: 0px;
+    
+}
+
+
+.sign-up-form{
+    width: 300px;
+    box-shadow: 0 0 3px 0 rgba(0,0,0,0,3);
+    background-color: pink;
+    padding: 50px;
+    margin: 8% auto 0;
+    text-align: start;
+}
+
+.sign-up-form h1{
+color: blue;
+
+}
+
+.input-box{
+    border-radius: 20px;
+    padding: 10px;
+    margin: 10px 0;
+    width: 100%;
+    border: 1px solid black;
+    outline: none;
+    cursor: pointer;
+}
+
+.signup-btn{
+    color: darkblue;
+    background-color: aqua;
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 15px;
+    margin: 10px 0;
+    outline: none;
+    cursor: pointer;
+}
+.icon{
+    width: 300px;
+    display: flex;
+    justify-content: center;
+}
+.awesome{
+    width: 20px;
+    padding: 10px;
+    border-radius: 50%;
+    border: 2px solid red;
+    margin: 10px;
+}
+
+.fa-facebook,.fa-linkedin{
+    font-size: 22px;
+    color: blue;
+    cursor: pointer;
+}
+.fa-google-plus{
+    font-size: 22px;
+    color: red;
+    cursor: pointer;
+
+}
+
+.awesome :hover{
+    color: yellow;
+}
+.signup-btn:active{
+    color: green;
+}
